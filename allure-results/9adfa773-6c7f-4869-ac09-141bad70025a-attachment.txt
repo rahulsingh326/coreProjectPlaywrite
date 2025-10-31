@@ -1,0 +1,8 @@
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI3ZjZmZmY2NjlkNmNiMGFiMDI3YWUiLCJ1c2VyRW1haWwiOiJqb2IucmFodWxzaW5naEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4ODgwNTgzODk4LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzYwNjg1OTY2LCJleHAiOjE3OTIyNDM1NjZ9.vFGVJB8DBSy4lFv4iWxyl1Q6x3FHtTejqGv1Qz0AF34
+{
+  orders: [ '68f1ef8ef669d6cb0a18d143' ],
+  productOrderId: [ '68a961459320a140fe1ca57a' ],
+  message: 'Order Placed Successfully'
+}
+68f1ef8ef669d6cb0a18d143
+[ 'ZARA COAT 3', 'ADIDAS ORIGINAL', 'iphone 13 pro' ]

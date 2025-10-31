@@ -1,0 +1,412 @@
+<testsuites id="" name="" tests="18" failures="2" skipped="1" errors="0" time="179.97336500000003">
+<testsuite name="BasicLoginTest.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="81.831" errors="0">
+<testcase name="Login to Pyramid core" classname="BasicLoginTest.spec.js" time="81.831">
+<system-out>
+<![CDATA[[33mtrue[39m
+[33mfalse[39m +++++++++++++
+[33mtrue[39m +++++++++++++++++++++++++++++
+[ [32m''[39m ]
+[ [32m'Dashboard'[39m ]
+[ [32m''[39m ]
+[ [32m'Org Chart'[39m ]
+[ [32m''[39m ]
+[ [32m'Tax Submission'[39m ]
+[ [32m''[39m ]
+[ [32m'Employee Referral'[39m ]
+[ [32m''[39m ]
+[ [32m'Project Mgmt'[39m ]
+[ [32m''[39m ]
+[ [32m'Timesheet'[39m ]
+[ [32m''[39m ]
+[ [32m'Human Resources'[39m ]
+[ [32m''[39m ]
+[ [32m'Library Mgmt'[39m ]
+[ [32m''[39m ]
+[ [32m'Leave Application'[39m ]
+[ [32m''[39m ]
+[ [32m'Travel'[39m ]
+[ [32m''[39m ]
+[ [32m'Info Desk'[39m ]
+[ [32m''[39m ]
+[ [32m'Venue Booking'[39m ]
+[ [32m''[39m ]
+[ [32m'Org.Capabilities'[39m ]
+Visible menu items: [33m13[39m
+Dashboard,Org Chart,Tax Submission,Employee Referral,Project Mgmt,Timesheet,Human Resources,Library Mgmt,Leave Application,Travel,Info Desk,Venue Booking,Org.Capabilities
+click performed on elements Dashboard
+Team Dash Bard elemet
+click performed on elements Org Chart
+ImgBtnWhereAmI Organization Chart
+click performed on elements Tax Submission
+
+        
+            
+                Investment Proof Submission 
+            
+            
+                #
+                
+                Financial Year
+                Start Date
+                End Date
+                Status
+                Last Action On
+                View
+            
+        
+        
+            
+                1
+                
+                2024-25
+                01/01/2025
+                01/31/2025
+                
+                        
+                
+                9/21/2025 12:35:32 AM
+                
+                    
+                        
+                    
+                
+            
+            
+                2
+                
+                2023-24
+                12/19/2023
+                01/28/2024
+                
+                        
+                
+                1/21/2024 6:19:37 PM
+                
+                    
+                        
+                    
+                
+            
+            
+                3
+                
+                2022-23
+                11/14/2022
+                01/06/2023
+                
+                        
+                
+                1/21/2023 4:22:50 PM
+                
+                    
+                        
+                    
+                
+            
+            
+                4
+                
+                2021-22
+                01/18/2022
+                01/19/2022
+                
+                        
+                
+                1/18/2022 1:54:08 PM
+                
+                    
+                        
+                    
+                
+            
+        
+     Tax Submission
+click performed on elements Employee Referral
+ Referred Candidate Current Jobs --Tax Submission
+click performed on elements Project Mgmt
+click performed on elements Timesheet
+click performed on elements Human Resources
+click performed on elements Library Mgmt
+click performed on elements Leave Application
+click performed on elements Travel
+click performed on elements Info Desk
+click performed on elements Venue Booking
+click performed on elements Org.Capabilities
+[33m9[39m
+Home
+HelpDesk
+KMPortal
+iRecruit
+Survey
+LMS
+AMS
+Navigator 365
+FAQ
+[
+  [32m'Home'[39m,
+  [32m'HelpDesk'[39m,
+  [32m'KMPortal'[39m,
+  [32m'iRecruit'[39m,
+  [32m'Survey'[39m,
+  [32m'LMS'[39m,
+  [32m'AMS'[39m,
+  [32m'Navigator 365'[39m,
+  [32m'FAQ'[39m
+]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="BasicLoginTest1.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="1" skipped="0" time="58.348" errors="0">
+<testcase name="Login to Pyramid core" classname="BasicLoginTest1.spec.js" time="58.348">
+<failure message="BasicLoginTest1.spec.js:10:1 Login to Pyramid core" type="FAILURE">
+<![CDATA[  BasicLoginTest1.spec.js:10:1 › Login to Pyramid core ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('label[for=\'rdTeam\']')
+    Expected: "Team"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for locator('label[for=\'rdTeam\']')
+
+
+       at ..\PageObject\HomePage.js:59
+
+      57 |         console.log("Befor click DashBoard")
+      58 |         await this.dashboardId.click();
+    > 59 |         await expect(this.dashBordTeam).toHaveText("Team");
+         |                                         ^
+      60 |         console.log("After DashBoard Click");
+      61 |         //await this.page.pause();
+      62 |        
+        at HomePage.clickDashBoard (D:\Playwright\PageObject\HomePage.js:59:41)
+        at D:\Playwright\tests\BasicLoginTest1.spec.js:53:1
+
+    attachment #1: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\BasicLoginTest1-Login-to-Pyramid-core\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\BasicLoginTest1-Login-to-Pyramid-core\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[QA Login Data: https://qa.pcod.com / qaUser / qaPass
+Running test with: rahul.singh@example.com, https://qa.pcod.com
+[ [32m''[39m ]
+[ [32m'Dashboard'[39m ]
+[ [32m''[39m ]
+[ [32m'Org Chart'[39m ]
+[ [32m''[39m ]
+[ [32m'Tax Submission'[39m ]
+[ [32m''[39m ]
+[ [32m'Employee Referral'[39m ]
+[ [32m''[39m ]
+[ [32m'Project Mgmt'[39m ]
+[ [32m''[39m ]
+[ [32m'Timesheet'[39m ]
+[ [32m''[39m ]
+[ [32m'Human Resources'[39m ]
+[ [32m''[39m ]
+[ [32m'Library Mgmt'[39m ]
+[ [32m''[39m ]
+[ [32m'Leave Application'[39m ]
+[ [32m''[39m ]
+[ [32m'Travel'[39m ]
+[ [32m''[39m ]
+[ [32m'Info Desk'[39m ]
+[ [32m''[39m ]
+[ [32m'Venue Booking'[39m ]
+[ [32m''[39m ]
+[ [32m'Org.Capabilities'[39m ]
+Visible menu items: [33m13[39m
+Dashboard,Org Chart,Tax Submission,Employee Referral,Project Mgmt,Timesheet,Human Resources,Library Mgmt,Leave Application,Travel,Info Desk,Venue Booking,Org.Capabilities
+Left panel items: Dashboard,Org Chart,Tax Submission,Employee Referral,Project Mgmt,Timesheet,Human Resources,Library Mgmt,Leave Application,Travel,Info Desk,Venue Booking,Org.Capabilities
+Befor click DashBoard
+
+[[ATTACHMENT|test-results\BasicLoginTest1-Login-to-Pyramid-core\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="Calander.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="8.025" errors="0">
+<testcase name="calander user case " classname="Calander.spec.js" time="8.025">
+<system-out>
+<![CDATA[Selected Date is  2027-06-15
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="fixtureTest.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="12.279" errors="0">
+<testcase name="Basic Login Test" classname="fixtureTest.spec.js" time="12.279">
+<system-out>
+<![CDATA[LoginPage fixture teardown if needed
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="MoreValidation.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="2" failures="0" skipped="0" time="20.229" errors="0">
+<testcase name="More Validation, Hidden element ,JavaScript popup and others" classname="MoreValidation.spec.js" time="8.293">
+</testcase>
+<testcase name="Screeen Shot Capture Method" classname="MoreValidation.spec.js" time="11.936">
+</testcase>
+</testsuite>
+<testsuite name="NetworkIntercept2.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="7.441" errors="0">
+<testcase name="@QW Security test request intercept" classname="NetworkIntercept2.spec.js" time="7.441">
+</testcase>
+</testsuite>
+<testsuite name="playwright.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="2" failures="0" skipped="0" time="8.307" errors="0">
+<testcase name="playwright special locators" classname="playwright.spec.js" time="3.991">
+</testcase>
+<testcase name="Playwright Special locators" classname="playwright.spec.js" time="4.316">
+</testcase>
+</testsuite>
+<testsuite name="UIBasictest.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="5" failures="1" skipped="1" time="124.46" errors="0">
+<testcase name="first playwright test case" classname="UIBasictest.spec.js" time="5.202">
+<system-out>
+<![CDATA[Google page title iis
+]]>
+</system-out>
+</testcase>
+<testcase name="Second playwrigt test case using Browser context Refrece" classname="UIBasictest.spec.js" time="20.549">
+<system-out>
+<![CDATA[LoginPage Practise | Rahul Shetty Academy
+Nokia Edge
+iphone X
+]]>
+</system-out>
+</testcase>
+<testcase name="test for dropdown , readio button" classname="UIBasictest.spec.js" time="96.443">
+<failure message="UIBasictest.spec.js:39:1 test for dropdown , readio button" type="FAILURE">
+<![CDATA[  UIBasictest.spec.js:39:1 › test for dropdown , readio button ─────────────────────────────────────
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.click: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for locator('#terms')
+        - locator resolved to <input id="terms" name="terms" type="checkbox"/>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div id="myModal" class="modal fade show">…</div> intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div id="myModal" class="modal fade show">…</div> intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        145 × waiting for element to be visible, enabled and stable
+            - element is visible, enabled and stable
+            - scrolling into view if needed
+            - done scrolling
+            - <div id="myModal" class="modal fade show">…</div> intercepts pointer events
+          - retrying click action
+            - waiting 500ms
+
+
+      46 |   await expect(page.locator("label.customradio").nth(1)).toBeChecked();
+      47 |   console.log(await page.locator("label.customradio").last().isChecked());
+    > 48 |   await page.locator("#terms").click();
+         |                                ^
+      49 |   await expect(page.locator("#terms")).toBeChecked();
+      50 |   await page.locator("#terms").uncheck();
+      51 |   expect(await page.locator("#terms").isChecked()).toBeFalsy();
+        at D:\Playwright\tests\UIBasictest.spec.js:48:32
+
+    Error Context: ..\test-results\UIBasictest-test-for-dropdown-readio-button\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\UIBasictest-test-for-dropdown-readio-button\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\UIBasictest-test-for-dropdown-readio-button\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[[33mtrue[39m
+
+[[ATTACHMENT|test-results\UIBasictest-test-for-dropdown-readio-button\error-context.md]]
+
+[[ATTACHMENT|test-results\UIBasictest-test-for-dropdown-readio-button\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="test of multiple window" classname="UIBasictest.spec.js" time="2.266">
+<system-out>
+<![CDATA[mentor@rahulshettyacademy.com
+mentor
+rahulshettyacademy.com
+rahulshettyacademy
+com
+rahulshettyacademy
+]]>
+</system-out>
+</testcase>
+<testcase name="test_record and playback " classname="UIBasictest.spec.js" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="UIClient.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="7.357" errors="0">
+<testcase name="@Web Client App login" classname="UIClient.spec.js" time="7.357">
+<system-out>
+<![CDATA[[ [32m'ZARA COAT 3'[39m, [32m'ADIDAS ORIGINAL'[39m, [32m'iphone 13 pro'[39m ]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="UIEndToEnd.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="14.328" errors="0">
+<testcase name="Web Client App login" classname="UIEndToEnd.spec.js" time="14.328">
+<system-out>
+<![CDATA[[ [32m'ZARA COAT 3'[39m, [32m'ADIDAS ORIGINAL'[39m, [32m'iphone 13 pro'[39m ]
+ | 68f89338f669d6cb0a241c78 | 
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="WebAPITest.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="4.758" errors="0">
+<testcase name="Web Client App login" classname="WebAPITest.spec.js" time="4.758">
+<system-out>
+<![CDATA[eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI3ZjZmZmY2NjlkNmNiMGFiMDI3YWUiLCJ1c2VyRW1haWwiOiJqb2IucmFodWxzaW5naEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4ODgwNTgzODk4LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzYxMTIxMDgzLCJleHAiOjE3OTI2Nzg2ODN9.Fc9b6CBhUBjBUiBVfFUXFG7c86Xx3PdHwimkXf0lpDM
+{
+  orders: [ [32m'68f8933bf669d6cb0a241c94'[39m ],
+  productOrderId: [ [32m'68a961459320a140fe1ca57a'[39m ],
+  message: [32m'Order Placed Successfully'[39m
+}
+68f8933bf669d6cb0a241c94
+[ [32m'ZARA COAT 3'[39m, [32m'ADIDAS ORIGINAL'[39m, [32m'iphone 13 pro'[39m ]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="WebAPITestFull.spec.js" timestamp="2025-10-22T08:16:55.737Z" hostname="" tests="1" failures="0" skipped="0" time="4.941" errors="0">
+<testcase name="@API Place the order" classname="WebAPITestFull.spec.js" time="4.941">
+<system-out>
+<![CDATA[eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI3ZjZmZmY2NjlkNmNiMGFiMDI3YWUiLCJ1c2VyRW1haWwiOiJqb2IucmFodWxzaW5naEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4ODgwNTgzODk4LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzYxMTIxMDg4LCJleHAiOjE3OTI2Nzg2ODh9.OOnXUK48MnMM-QNIQDRgGf_hI4sG8C5hdnrdhHvfTgk
+{
+  orders: [ [32m'68f89340f669d6cb0a241cb9'[39m ],
+  productOrderId: [ [32m'68a961459320a140fe1ca57a'[39m ],
+  message: [32m'Order Placed Successfully'[39m
+}
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

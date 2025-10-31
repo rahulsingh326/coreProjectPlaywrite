@@ -1,0 +1,15 @@
+{
+  "environments": {
+    "qa": {
+      "login": {
+        "url": "https://qa.pcod.com",
+        "username": "qaUser",
+        "password": "qaPass"
+      }
+    }
+  },
+  "users": [
+    { "tag": "login1", "email": "test1@example.com", "role": "admin" },
+    { "tag": "login2", "email": "test2@example.com", "role": "user" }
+  ]
+}

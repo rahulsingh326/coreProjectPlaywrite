@@ -1,0 +1,151 @@
+false
+false +++++++++++++
+true +++++++++++++++++++++++++++++
+[ '' ]
+[ 'Dashboard' ]
+[ '' ]
+[ 'Org Chart' ]
+[ '' ]
+[ 'Tax Submission' ]
+[ '' ]
+[ 'Employee Referral' ]
+[ '' ]
+[ 'Project Mgmt' ]
+[ '' ]
+[ 'Timesheet' ]
+[ '' ]
+[ 'Human Resources' ]
+[ '' ]
+[ 'Library Mgmt' ]
+[ '' ]
+[ 'Leave Application' ]
+[ '' ]
+[ 'Travel' ]
+[ '' ]
+[ 'Info Desk' ]
+[ '' ]
+[ 'Venue Booking' ]
+[ '' ]
+[ 'Org.Capabilities' ]
+Visible menu items: 13
+Dashboard,Org Chart,Tax Submission,Employee Referral,Project Mgmt,Timesheet,Human Resources,Library Mgmt,Leave Application,Travel,Info Desk,Venue Booking,Org.Capabilities
+click performed on elements Dashboard
+Team Dash Bard elemet
+click performed on elements Org Chart
+ImgBtnWhereAmI Organization Chart
+click performed on elements Tax Submission
+
+        
+            
+                Investment Proof Submission 
+            
+            
+                #
+                
+                Financial Year
+                Start Date
+                End Date
+                Status
+                Last Action On
+                View
+            
+        
+        
+            
+                1
+                
+                2024-25
+                01/01/2025
+                01/31/2025
+                
+                        
+                
+                9/21/2025 12:35:32 AM
+                
+                    
+                        
+                    
+                
+            
+            
+                2
+                
+                2023-24
+                12/19/2023
+                01/28/2024
+                
+                        
+                
+                1/21/2024 6:19:37 PM
+                
+                    
+                        
+                    
+                
+            
+            
+                3
+                
+                2022-23
+                11/14/2022
+                01/06/2023
+                
+                        
+                
+                1/21/2023 4:22:50 PM
+                
+                    
+                        
+                    
+                
+            
+            
+                4
+                
+                2021-22
+                01/18/2022
+                01/19/2022
+                
+                        
+                
+                1/18/2022 1:54:08 PM
+                
+                    
+                        
+                    
+                
+            
+        
+     Tax Submission
+click performed on elements Employee Referral
+ Referred Candidate Current Jobs --Tax Submission
+click performed on elements Project Mgmt
+click performed on elements Timesheet
+click performed on elements Human Resources
+click performed on elements Library Mgmt
+click performed on elements Leave Application
+click performed on elements Travel
+click performed on elements Info Desk
+click performed on elements Venue Booking
+click performed on elements Org.Capabilities
+9
+Home
+HelpDesk
+KMPortal
+iRecruit
+Survey
+LMS
+AMS
+Navigator 365
+FAQ
+[
+  'Home',
+  'HelpDesk',
+  'KMPortal',
+  'iRecruit',
+  'Survey',
+  'LMS',
+  'AMS',
+  'Navigator 365',
+  'FAQ'
+]

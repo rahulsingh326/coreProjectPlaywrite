@@ -1,0 +1,32 @@
+QA Login Data: https://qa.pcod.com / qaUser / qaPass
+Running test with: rahul.singh@example.com, https://qa.pcod.com
+[ '' ]
+[ 'Dashboard' ]
+[ '' ]
+[ 'Org Chart' ]
+[ '' ]
+[ 'Tax Submission' ]
+[ '' ]
+[ 'Employee Referral' ]
+[ '' ]
+[ 'Project Mgmt' ]
+[ '' ]
+[ 'Timesheet' ]
+[ '' ]
+[ 'Human Resources' ]
+[ '' ]
+[ 'Library Mgmt' ]
+[ '' ]
+[ 'Leave Application' ]
+[ '' ]
+[ 'Travel' ]
+[ '' ]
+[ 'Info Desk' ]
+[ '' ]
+[ 'Venue Booking' ]
+[ '' ]
+[ 'Org.Capabilities' ]
+Visible menu items: 13
+Dashboard,Org Chart,Tax Submission,Employee Referral,Project Mgmt,Timesheet,Human Resources,Library Mgmt,Leave Application,Travel,Info Desk,Venue Booking,Org.Capabilities
+Left panel items: Dashboard,Org Chart,Tax Submission,Employee Referral,Project Mgmt,Timesheet,Human Resources,Library Mgmt,Leave Application,Travel,Info Desk,Venue Booking,Org.Capabilities
+Befor click DashBoard

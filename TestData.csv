@@ -1,0 +1,3 @@
+tag,username,password,url
+login1,rahul.singh@example.com,Admin@123,https://qa.pcod.com
+login2,test.user@example.com,User@123,https://stage.pcod.com

@@ -1,0 +1,23 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+     "Allure-Report": "allure generate allure-results --clean -o allure-report && allure open allure-report",
+     "webTest": "@web"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.3.0",
+    "allure-playwright": "^3.4.1"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "exceljs": "^4.4.0"
+  }
+}
